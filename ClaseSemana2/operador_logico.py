@@ -10,8 +10,8 @@ import os
 print("=== SECCIÓN 1: Evaluando Expresiones Lógicas ===")
 
 edad_estudiante = 18
-tiene_carnet = False
-promedio_notas = 5
+tiene_carnet = True
+promedio_notas = 6
 
 # Evaluación relacional
 es_mayor_de_edad = edad_estudiante >= 18

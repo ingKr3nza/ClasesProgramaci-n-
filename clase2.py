@@ -50,7 +50,13 @@ print("\n")
 
 a = 10
 b = 5
+
+print(f"Valor inicial de a -> {a}")
+print(f"Valor inicial de b -> {b}")
+
 c = a + b  # c vale 15
+
+print(f"Valor inicial de c -> {c}")
 
 a = a + 2  # a cambia a 12
 b = c - a  # b cambia a (15 - 12) = 3

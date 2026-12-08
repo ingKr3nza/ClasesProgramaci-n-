@@ -9,8 +9,8 @@ def solicitar_edad_valida():
             # Simulación de lectura de datos de entrada
             entrada = input("Ingrese su edad (número entero positivo): ")
             edad = int(entrada)
-            if edad < 0 or edad > 120:
-                print("[VALIDACIÓN] La edad debe estar entre 0 y 120 años. Intente de nuevo.")
+            if edad <= 18 or edad >= 100:
+                print("[VALIDACIÓN] Debe ser mayor de edad o debe estar menos cercano a la muerte")
                 continue
             return edad
         except ValueError:

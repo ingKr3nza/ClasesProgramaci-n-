@@ -12,7 +12,8 @@ git_workflow = [
     ("5. git commit -m 'Clase 3: Condicionales en Python'", "Guarda una foto (snapshot) del proyecto con un mensaje descriptivo."),
     ("6. git branch -M main", "Asegura la rama principal llamada 'main'."),
     ("7. git remote add origin <URL>", "Conecta el repositorio local con el repositorio en GitHub."),
-    ("8. git push -u origin main", "Sube los cambios locales al repositorio remoto en GitHub.")
+    ("8. git push -u origin main", "Sube los cambios locales al repositorio remoto en GitHub."),
+    ("9. git checkout", "Sirve para saber en que rama estoy")
 ]
 
 for comando, descripcion in git_workflow:
